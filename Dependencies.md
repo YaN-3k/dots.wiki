@@ -7,6 +7,8 @@ alacritty | is a cross-platform, gpu-accelerated terminal emulator
 stow | manage farms of symbolic links (easy storage dotfiles)
 xorg-server | is our old, but still working graphical server
 xorg-xinit | is a tool to start session X (instead of dm)
+xdotool | command-line X11 automation tool
+xdo | perform actions on windows
 picom | is a compositor for X11
 xwallpaper | wallpaper setting utility for X
 sxiv | is Simple X Image Viewer
@@ -46,7 +48,7 @@ cronie | is a cron implementations
 
 One liner for Arch:
 ```
-sudo pacman -S bspwm sxhkd alacritty stow xorg-server xorg-xinit picom xwallpaper sxiv xdg-user-dirs xcape xclip slock unclutter tmux neovim vifm dunst python-pip zsh pulseaudio-alsa mpd mpc ncmpcpp neomutt abook firefox qutebrowser arc-gtk-theme ttf-dejavu ttf-inconsolata ttf-font-awesome zathura zathura-djvu zathura-pdf-mupdf cronie
+sudo pacman -S bspwm sxhkd alacritty stow xorg-server xorg-xinit xdo xdotool picom xwallpaper sxiv xdg-user-dirs xcape xclip slock unclutter tmux neovim vifm dunst python-pip zsh fzf pulseaudio-alsa mpd mpc ncmpcpp neomutt abook firefox qutebrowser arc-gtk-theme ttf-dejavu ttf-inconsolata ttf-font-awesome zathura zathura-djvu zathura-pdf-mupdf cronie
 ```
 AUR:
 ```

@@ -1,6 +1,6 @@
 #### Install dependencies.
 Check the list of [dependencies](Dependencies) and install the necessary programs and fonts.
-#### Clone repo.
+#### Clone the repo.
 ```
 $ git clone https://github.com/Cherrry9/Dotfiles ~/Dotfiles
 ```
@@ -12,7 +12,7 @@ $ xdg-user-dirs-update
 ```
 $ cd ~/Dotfiles
 ```
-#### Pull submodule.
+#### Pull submodules.
 ```
 $ git submodule update --init --recursive
 ```
@@ -43,10 +43,6 @@ $ make
 $ sudo make install
 ```
 #### Neovim
-Install pynvim via python-pip:
-```
-$ pip3 install --user pynvim
-```
 Install plugins:
 ```
 $ nvim
@@ -61,10 +57,12 @@ $ nvim
 ```
 ### Note
 My wallpapers are in [Cherrry9/Wallpapers](https://github.com/Cherrry9/Wallpapers)<br>
-To see the custom sudo prompt with bee, add these lines to `/etc/sudoers`:
+I created the telegram theme for my rice - [Dotfiles/config/.local/share/TelegramDesktop](https://github.com/Cherrry9/Dotfiles/tree/master/config/.local/share/TelegramDesktop)<br>
+You can see all my keybindings with the description using `super + F2` (`$ show_help`)<br>
+To see the custom sudo prompt with the bee, add these lines to `/etc/sudoers`:
 ```
 Defaults  lecture="always"
-Defaults  lecture_file="/home/<your_user>/.local/share/sudo"
+Defaults  lecture_file="/home/<your_user>/.local/share/sudoers.bee"
 ```
 To view the custom login screen with Arch logo on tty:
 ```
